@@ -21,3 +21,7 @@ Ex 2: If there is a layout issue on your HTML page, add a red outline to all the
 
 Ex 3: If you suspect a timing issue, add an intentional delay to check your assumption.
 
+Are there things where, if they existed, they would help you solve the problem?
+_I call this "if-only" thinking or "wishful" thinking_
+Ex 1: If only you could break on XHR requests, it would make your life easier. Then you can research to see if something like this exists.
+Ex 2: If only bower let me develop addons locally, it would speed up my development time. Then you can research to see if this option exists.
