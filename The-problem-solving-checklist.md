@@ -1,15 +1,18 @@
 ####Has this problem been solved already?
 
 
-####Is there a related problem that will lead me to a solution?
+####Is there a related or equivalent problem that will lead me to a solution?
 
-Ex: A solution to the problem in a different language.
+Ex 1: A solution to the problem in a different language.
+Ex 2: Performing a hit test--knowing if you clicked on something--is the same as knowing if a point is inside of a polygon.
 
 ####Is there a solved problem that could contain my solution?
 
 Ex 1: Look at another ember addon to see how they do configuration
 
 Ex 2: Look at an e-commerce platform to figure out a good database architecture for your custom e-commerce site
+
+Ex 3: You want to figure out how to do collision detection, so you look for an open source video game to see how they do it.
 
 ####Can I break this problem down into smaller problems?
 
