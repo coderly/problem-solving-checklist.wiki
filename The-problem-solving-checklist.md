@@ -14,6 +14,8 @@ Ex 2: Look at an e-commerce platform to figure out a good database architecture 
 
 Ex 3: You want to figure out how to do collision detection, so you look for an open source video game to see how they do it.
 
+Ex 4: I want to keep track of which routes get hit in an Ember application. If you look for how to track page views using an analytics library, that will contain your solution. This is because in order to track page views, you probably need to be able to hook into when a route is hit.
+
 ####Can I break this problem down into smaller problems?
 
 ####Can I exaggerate the problem or make it more obvious?
